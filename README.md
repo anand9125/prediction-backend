@@ -50,3 +50,5 @@ The Anchor program and frontend UI are maintained in separate repositories.
    - View market list and status  
 
 ---
+
+<!-- Last reviewed: 2027-01-01 -->
